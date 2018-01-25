@@ -13,3 +13,11 @@ using (var lua = new Lua()) {
         Console.WriteLine(String.Concat('The time is ', DateTime.UtcNow.ToString()))");
 }
 ```
+
+`Lua` environments also support dynamic access:
+```csharp
+using (dynamic lua = new Lua()) {
+    lua.x = 10;
+    lua.x += 1566;
+}
+```
