@@ -13,5 +13,3 @@ using (var lua = new Lua()) {
         Console.WriteLine(String.Concat('The time is ', DateTime.UtcNow.ToString()))");
 }
 ```
-
-The `DoString` method will execute Lua code within that environment.
