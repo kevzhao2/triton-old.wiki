@@ -14,7 +14,7 @@ using (var lua = new Lua()) {
 }
 ```
 
-`Lua` environments also support dynamic access:
+`Lua` instances also support dynamic access:
 ```csharp
 using (dynamic lua = new Lua()) {
     lua.x = 10;
