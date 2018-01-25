@@ -1,5 +1,5 @@
 # Tables
-Tables can be created using the `CreateTable` function, as below:
+Tables can be created using the `CreateTable` function:
 ```csharp
 var table = lua.CreateTable();
 ```
