@@ -21,4 +21,4 @@ using (var lua2 = new Lua()) {
 }
 ```
 
-All reference objects are cached in a weak table, enabling them to be efficiently reused. So long as these .NET objects exist, the corresponding Lua objects can never be collected by the garbage collector. If they are collected by the .NET garbage collector, then Triton will free the references from the Lua registry at the next opportune time, typically when a call occurs. This enables the Lua garbage collector to collect the corresponding Lua objects.
+All reference objects are cached in a weak table, enabling them to be efficiently reused. So long as these .NET objects exist, the corresponding Lua objects can never be collected by the garbage collector. If they are collected by the .NET garbage collector, then Triton will free the references from the Lua registry at the next opportune time, typically when a call occurs. This will then enable the Lua garbage collector to collect the corresponding Lua objects.
