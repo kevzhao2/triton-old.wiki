@@ -26,7 +26,7 @@ table.x = 10;
 table.x += 10;
 ```
 
-If the table has the relevant metamethods (such as `__add` for addition, `__sub` for subtraction, etc), you may also use operations:
+If the table has the relevant metamethods (such as `__add` for addition, `__sub` for subtraction, etc), you may also perform operations:
 ```csharp
 dynamic table = ...
 dynamic table2 = ...
