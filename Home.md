@@ -8,6 +8,9 @@ To get started, you should create a new `Lua` instance, which will create a new 
 ```csharp
 using (var lua = new Lua()) {
     lua.DoString("print('Hello, world!')");
+    lua.DoString(@"
+        using 'System'
+        Console.WriteLine(String.Concat('The time is ', DateTime.UtcNow.ToString()))");
 }
 ```
 
