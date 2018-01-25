@@ -2,7 +2,7 @@
 
 # Internals
 
-[[Lua-to--.NET-Value-Conversion]]
+[Lua to .NET Value Conversion](https://github.com/kevzhao2/Triton/wiki/Lua-to--.NET-Value-Conversion)
 
 # Data Types
 
