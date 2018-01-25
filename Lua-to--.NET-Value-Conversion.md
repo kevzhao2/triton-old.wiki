@@ -1,5 +1,5 @@
 # Lua to .NET Value Conversion
-Lua has nine different types of values, and they are listed [here](https://www.lua.org/manual/5.3/manual.html#lua_type). Triton will automatically convert them into .NET values as below:
+Lua has nine different types of values, and they are listed [here](https://www.lua.org/manual/5.3/manual.html#lua_type). They are automatically converted to .NET values as below:
 
 * nil: `null`.
 * boolean: `bool`.
