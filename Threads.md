@@ -15,4 +15,5 @@ The resulting thread can then be resumed using the `Resume` method, so long as `
 `LuaThread`s support dynamic access:
 ```csharp
 dynamic thread = (LuaThread)lua.DoString("return coroutine.create(function() return 4 end)")[0];
-Assert.Equal(4L, thread());```
+Assert.Equal(4L, thread());
+```
