@@ -9,4 +9,10 @@ var function = lua.LoadString(@"
     print('val 2: ' .. y)");
 ```
 
-The resulting thread can then be resumed using the `Resume` method, so long as `CanResume` is true. 
+The resulting thread can then be resumed using the `Resume` method, so long as `CanResume` is true.
+
+# Dynamic Access
+`LuaThread`s support dynamic access:
+```csharp
+dynamic thread = (LuaThread)lua.DoString("return coroutine.create(function() return 4 end)")[0];
+Assert.Equal(4L, thread());```
